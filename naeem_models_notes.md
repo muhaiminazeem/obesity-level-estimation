@@ -1,0 +1,3 @@
+- *Dataset Exploration:* Verified 2,111 records across 7 balanced obesity classes (Insufficient_Weight through Obesity_Type_III) with 16 eating, physical activity, and body measurement features.
+- *Baselines & Information Gain:* Computed Shannon Information Gain on high-calorie food consumption (FAVC) and trained Gaussian Naive Bayes as a probabilistic baseline.
+- *Random Forest & MLP:* Tuned Random Forest (GridSearchCV over n_estimators, max_depth, min_samples_leaf) and MLP Neural Network (hidden_layer_sizes, activation, alpha with early_stopping=True) using f1_macro scoring.
